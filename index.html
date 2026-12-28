@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="key" content="%KEY%">
+<title>Shorts uploader</title>
+<link rel="icon" href="/web/icon.svg">
+<link rel="stylesheet" href="/web/fonts.css">
+<link rel="stylesheet" href="/web/app.css">
+</head>
+<body>
+<header class="top">
+  <nav aria-label="Pages">
+    <button data-page="review" aria-current="page">Review</button>
+    <button data-page="posted">Analytics</button>
+    <button data-page="channels">Channels</button>
+    <button data-page="space">Free up space</button>
+  </nav>
+  <button class="plain" id="addBtn">Add a video</button>
+</header>
+<main id="review" class="page">
+  <aside class="rail" aria-label="Videos to review"><div id="list"></div></aside>
+  <section class="stage" aria-label="Preview" id="stage"></section>
+  <section class="desk" id="desk" aria-label="Upload details"></section>
+</main>
+<main id="posted" class="page" hidden></main>
+<main id="channels" class="page" hidden></main>
+<main id="space" class="page" hidden></main>
+<dialog id="vidDlg"></dialog>
+<dialog id="delDlg" aria-labelledby="delTitle"></dialog>
+<dialog id="addDlg" aria-labelledby="addTitle"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="offline" hidden>The uploader isn't running. Close this window and open "Open uploader.bat" again.</div>
+<script src="/web/app.js"></script>
+</body>
+</html>

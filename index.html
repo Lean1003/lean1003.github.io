@@ -3,35 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="key" content="%KEY%">
 <title>Shorts uploader</title>
-<link rel="icon" href="/web/icon.svg">
-<link rel="stylesheet" href="/web/fonts.css">
-<link rel="stylesheet" href="/web/app.css">
+<style>body{font:18px/1.6 system-ui,sans-serif;max-width:40em;margin:10vh auto;padding:0 1.2em;color:#1b1d20}h1{line-height:1.15}a{color:#14603f}</style>
 </head>
 <body>
-<header class="top">
-  <nav aria-label="Pages">
-    <button data-page="review" aria-current="page">Review</button>
-    <button data-page="posted">Analytics</button>
-    <button data-page="channels">Channels</button>
-    <button data-page="space">Free up space</button>
-  </nav>
-  <button class="plain" id="addBtn">Add a video</button>
-</header>
-<main id="review" class="page">
-  <aside class="rail" aria-label="Videos to review"><div id="list"></div></aside>
-  <section class="stage" aria-label="Preview" id="stage"></section>
-  <section class="desk" id="desk" aria-label="Upload details"></section>
-</main>
-<main id="posted" class="page" hidden></main>
-<main id="channels" class="page" hidden></main>
-<main id="space" class="page" hidden></main>
-<dialog id="vidDlg"></dialog>
-<dialog id="delDlg" aria-labelledby="delTitle"></dialog>
-<dialog id="addDlg" aria-labelledby="addTitle"></dialog>
-<div id="toast" role="status" aria-live="polite"></div>
-<div id="offline" hidden>The uploader isn't running. Close this window and open "Open uploader.bat" again.</div>
-<script src="/web/app.js"></script>
+<h1>Shorts uploader</h1>
+<p>A small app for Windows that I made for myself. I use it to review my finished videos and upload them to my own YouTube channels, and to see how they are doing.</p>
+<h2>What it does</h2>
+<ul>
+<li>Uploads or schedules a video on a channel I own, only when I press Upload.</li>
+<li>Reads the views and analytics of my own channels and shows them to me.</li>
+</ul>
+<p>It runs only on my computer. It isn't offered to other people and has no accounts or servers.</p>
+<p><a href="privacy.html">Privacy policy</a></p>
 </body>
 </html>
